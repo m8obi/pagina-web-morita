@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería Morita | Ancud, Chiloé</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --mora-dark: #4a1936;
+            --mora-light: #8e44ad;
+            --whatsapp: #25d366;
+            --crema: #fdfaf6;
+            --texto: #333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--crema); color: var(--texto); line-height: 1.6; scroll-behavior: smooth; }
+
+        /* Navegación */
+        header {
+            background-color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.8rem; color: var(--mora-dark); font-weight: bold; }
+        nav a { text-decoration: none; color: var(--texto); margin-left: 20px; font-weight: 600; }
+
+        /* Hero */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=1920') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: 4rem; margin-bottom: 1rem; }
+
+        /* Botones Generales */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-mora { background-color: var(--mora-light); color: white; }
+        .btn-mora:hover { background-color: var(--mora-dark); transform: translateY(-3px); }
+        
+        .btn-outline { border: 2px solid white; color: white; margin-left: 10px; }
+        .btn-outline:hover { background: white; color: var(--mora-dark); }
+
+        .btn-maps { background-color: #4285F4; color: white; margin-top: 20px; }
+
+        /* WhatsApp Flotante */
+        .wsp-float {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background-color: var(--whatsapp);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+        .wsp-float:hover { transform: scale(1.1); }
+
+        /* Secciones */
+        .section { padding: 100px 10%; text-align: center; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 40px; }
+        .card { background: white; padding: 20px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .card img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; }
+
+        footer { background-color: var(--mora-dark); color: white; padding: 50px 10%; text-align: center; }
+
+        @media (max-width: 768px) { .hero h1 { font-size: 2.5rem; } nav { display: none; } }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/56912345678" class="wsp-float" target="_blank">
+        <span>WP</span> </a>
+
+    <header>
+        <div class="logo">Morita Ancud</div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#menu">Menú</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h1>Cafetería Morita</h1>
+        <p style="font-size: 1.2rem; margin-bottom: 2rem;">El rincón más dulce de la Isla Grande.</p>
+        <div>
+            <a href="#menu" class="btn btn-mora">Ver la Carta</a>
+            <a href="https://instagram.com" class="btn btn-outline" target="_blank">Seguir en IG</a>
+        </div>
+    </section>
+
+    <section id="menu" class="section">
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem;">Tentaciones del Sur</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1541167760496-162955ed8a9f?auto=format&fit=crop&q=80&w=600" alt="Café">
+                <h3 style="margin: 15px 0;">Café Especial</h3>
+                <p>Latte, Capuccino y filtrados.</p>
+                <a href="https://wa.me/56912345678?text=Hola!%20Quiero%20pedir%20un%20café" class="btn btn-mora" style="margin-top: 15px; padding: 8px 20px; font-size: 0.9rem;">Pedir ahora</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&q=80&w=600" alt="Pastelería">
+                <h3 style="margin: 15px 0;">Kuchen Chilote</h3>
+                <p>Receta tradicional de murta o manzana.</p>
+                <a href="https://wa.me/56912345678?text=Hola!%20Quiero%20consultar%20por%20los%20pasteles" class="btn btn-mora" style="margin-top: 15px; padding: 8px 20px; font-size: 0.9rem;">Consultar variedades</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <h2 style="font-family: 'Playfair Display', serif; margin-bottom: 20px;">¿Dónde estamos?</h2>
+        <p>Estamos ubicados en el centro de Ancud, Chiloé.</p>
+        <p>Atención: Lunes a Sábado 10:00 - 19:00 hrs.</p>
+        
+        <a href="https://www.google.com/maps/search/cafeteria+en+ancud" target="_blank" class="btn btn-maps">
+            📍 Abrir en Google Maps
+        </a>
+
+        <div style="margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
+            <p>© 2026 Cafetería Morita - Ancud</p>
+        </div>
+    </footer>
+
+</body>
+</html>
